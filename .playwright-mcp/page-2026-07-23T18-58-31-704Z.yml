@@ -1,0 +1,700 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "Skip to content" [ref=e5] [cursor=pointer]:
+          - /url: "#skip"
+        - generic [ref=e6]:
+          - link [ref=e7] [cursor=pointer]:
+            - /url: /
+            - button [ref=e8]:
+              - img "OpenRouter" [ref=e11]
+          - button "Search" [ref=e14] [cursor=pointer]:
+            - generic [ref=e19]:
+              - generic [ref=e20]: ⌘
+              - generic [ref=e21]: K
+          - generic [ref=e22]:
+            - link [ref=e23] [cursor=pointer]:
+              - /url: /models
+              - button "Models" [ref=e24]
+            - link [ref=e25] [cursor=pointer]:
+              - /url: /fusion
+              - button "Fusion" [ref=e26]
+            - link [ref=e27] [cursor=pointer]:
+              - /url: /chat
+              - button "Chat" [ref=e28]
+            - link [ref=e29] [cursor=pointer]:
+              - /url: /rankings
+              - button "Rankings" [ref=e30]
+            - link [ref=e31] [cursor=pointer]:
+              - /url: /apps
+              - button "Apps" [ref=e32]
+            - link [ref=e33] [cursor=pointer]:
+              - /url: /docs/quickstart
+              - button "Docs" [ref=e34]
+            - button "Sign Up" [ref=e37] [cursor=pointer]
+    - generic [ref=e39]:
+      - generic [ref=e41]:
+        - navigation [ref=e42]:
+          - generic [ref=e44]:
+            - region [ref=e45]:
+              - generic [ref=e46]:
+                - heading [level=3] [ref=e48]:
+                  - button "Input Modalities" [expanded] [ref=e49] [cursor=pointer]
+                - region "Input Modalities" [ref=e56]:
+                  - generic [ref=e60]:
+                    - link [ref=e63] [cursor=pointer]:
+                      - /url: /models?input_modalities=text
+                      - button "Text" [ref=e64]
+                    - link [ref=e68] [cursor=pointer]:
+                      - /url: /models?input_modalities=image
+                      - button "Image" [ref=e69]
+                    - link [ref=e73] [cursor=pointer]:
+                      - /url: /models?input_modalities=file
+                      - button "File" [ref=e74]
+                    - link [ref=e78] [cursor=pointer]:
+                      - /url: /models?input_modalities=audio
+                      - button "Audio" [ref=e79]
+                    - link [ref=e83] [cursor=pointer]:
+                      - /url: /models?input_modalities=video
+                      - button "Video" [ref=e84]
+            - region [ref=e86]:
+              - heading [level=3] [ref=e89]:
+                - button "Context length" [ref=e90] [cursor=pointer]
+            - region [ref=e97]:
+              - heading [level=3] [ref=e100]:
+                - button "Prompt pricing" [ref=e101] [cursor=pointer]
+            - region [ref=e108]:
+              - heading [level=3] [ref=e111]:
+                - button "Series" [ref=e112] [cursor=pointer]
+            - region [ref=e119]:
+              - heading [level=3] [ref=e122]:
+                - button "Categories" [ref=e123] [cursor=pointer]
+            - region [ref=e131]:
+              - heading [level=3] [ref=e134]:
+                - button "Supported Parameters" [ref=e135] [cursor=pointer]
+            - region [ref=e142]:
+              - heading [level=3] [ref=e145]:
+                - button "Distillable" [ref=e146] [cursor=pointer]
+            - region [ref=e153]:
+              - heading [level=3] [ref=e156]:
+                - button "Zero Data Retention" [ref=e157] [cursor=pointer]
+            - region [ref=e164]:
+              - generic [ref=e166]:
+                - heading [level=3] [ref=e167]:
+                  - button "In-Region Routing" [ref=e168] [cursor=pointer]
+                - button "Information" [ref=e176] [cursor=pointer]
+            - region [ref=e179]:
+              - heading [level=3] [ref=e182]:
+                - button "Output pricing" [ref=e183] [cursor=pointer]
+            - region [ref=e190]:
+              - heading [level=3] [ref=e193]:
+                - button "Model age" [ref=e194] [cursor=pointer]
+            - region [ref=e201]:
+              - generic [ref=e203]:
+                - heading [level=3] [ref=e204]:
+                  - button "Tool Calling" [ref=e205] [cursor=pointer]
+                - button "Tool calling success rate (percentage of requests that complete with a tool_calls finish reason)" [ref=e213] [cursor=pointer]
+            - region [ref=e216]:
+              - heading [level=3] [ref=e218]:
+                - button "Inactive Models" [ref=e219] [cursor=pointer]
+            - region [ref=e226]:
+              - heading [level=3] [ref=e228]:
+                - button "Artificial Analysis" [ref=e229] [cursor=pointer]
+            - region [ref=e236]:
+              - heading [level=3] [ref=e238]:
+                - button "Design Arena" [ref=e239] [cursor=pointer]
+            - region [ref=e246]:
+              - heading [level=3] [ref=e248]:
+                - button "Providers" [ref=e249] [cursor=pointer]
+            - region [ref=e256]:
+              - heading [level=3] [ref=e258]:
+                - button "Model Authors" [ref=e259] [cursor=pointer]
+        - generic [ref=e268]:
+          - generic [ref=e269]:
+            - generic [ref=e270]:
+              - heading "Models" [level=1] [ref=e271]
+              - generic [ref=e272]:
+                - link "Compare" [ref=e273] [cursor=pointer]:
+                  - /url: /compare
+                - link [ref=e712] [cursor=pointer]:
+                  - /url: /discover
+                  - text: Explore Models
+                  - generic [ref=e277]:
+                    - img "Favicon for google" [ref=e713]
+                    - img "Favicon for x-ai" [ref=e714]
+            - generic [ref=e288]:
+              - textbox "Search models..." [ref=e290]
+              - combobox [ref=e291] [cursor=pointer]:
+                - generic [ref=e295]: Newest
+              - textbox [ref=e299]: newest
+              - tablist "Models display format" [ref=e302]:
+                - tab "List view" [selected] [ref=e303] [cursor=pointer]
+                - tab "Table view" [ref=e305] [cursor=pointer]
+            - tablist "Filter models by output modality" [ref=e309]:
+              - tab "All" [selected] [ref=e310] [cursor=pointer]
+              - tab "Text 343" [ref=e311] [cursor=pointer]:
+                - generic [ref=e312]:
+                  - text: Text
+                  - generic [ref=e315]: "343"
+              - tab "Image 40" [ref=e316] [cursor=pointer]:
+                - generic [ref=e317]:
+                  - text: Image
+                  - generic [ref=e322]: "40"
+              - tab "Embeddings 27" [ref=e323] [cursor=pointer]:
+                - generic [ref=e324]:
+                  - text: Embeddings
+                  - generic [ref=e335]: "27"
+              - tab "Audio 4" [ref=e336] [cursor=pointer]:
+                - generic [ref=e337]:
+                  - text: Audio
+                  - generic [ref=e339]: "4"
+              - tab "Video 17" [ref=e340] [cursor=pointer]:
+                - generic [ref=e341]:
+                  - text: Video
+                  - generic [ref=e345]: "17"
+              - tab "Rerank 4" [ref=e346] [cursor=pointer]:
+                - generic [ref=e347]:
+                  - text: Rerank
+                  - generic [ref=e351]: "4"
+              - tab "Speech 15" [ref=e352] [cursor=pointer]:
+                - generic [ref=e353]:
+                  - text: Speech
+                  - generic [ref=e358]: "15"
+              - tab "Transcription 12" [ref=e359] [cursor=pointer]:
+                - generic [ref=e360]:
+                  - text: Transcription
+                  - generic [ref=e364]: "12"
+          - list [ref=e368]:
+            - listitem [ref=e369]:
+              - generic [ref=e370] [cursor=pointer]:
+                - 'link "Microsoft: MAI-Image-2.5 Pro" [ref=e371]':
+                  - /url: /microsoft/mai-image-2.5-pro
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e372]:
+                            - /url: /microsoft
+                            - img "Favicon for microsoft" [ref=e376]
+                          - 'link "Microsoft: MAI-Image-2.5 Pro"':
+                            - /url: /microsoft/mai-image-2.5-pro
+                          - button "Copy to clipboard" [ref=e377]
+                        - generic:
+                          - generic: 31K tokens
+                          - button "Tokens processed in the last 7 days" [ref=e381]
+                      - generic:
+                        - link "Microsoft's MAI-Image-2.5 is a high-quality image generation model available via Azure AI Foundry. It produces photorealistic and artistic images from text prompts with support for various aspect ratios.":
+                          - /url: /microsoft/mai-image-2.5-pro
+                          - generic:
+                            - paragraph: Microsoft's MAI-Image-2.5 is a high-quality image generation model available via Azure AI Foundry. It produces photorealistic and artistic images from text prompts with support for various aspect ratios.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "microsoft" [ref=e384]:
+                              - /url: /microsoft
+                          - generic: Jul 23, 2026
+                          - generic: 4K context
+                          - generic [ref=e385]: $5/M tokens
+            - listitem [ref=e388]:
+              - generic [ref=e389] [cursor=pointer]:
+                - 'link "Microsoft: MAI-Voice-2-Flash" [ref=e390]':
+                  - /url: /microsoft/mai-voice-2-flash
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e391]:
+                            - /url: /microsoft
+                            - img "Favicon for microsoft" [ref=e395]
+                          - 'link "Microsoft: MAI-Voice-2-Flash"':
+                            - /url: /microsoft/mai-voice-2-flash
+                          - button "Copy to clipboard" [ref=e396]
+                        - generic:
+                          - generic: 5K tokens
+                          - button "Tokens processed in the last 7 days" [ref=e400]
+                      - generic:
+                        - link "MAI-Voice-2-Flash is a low-latency text-to-speech model from Microsoft for voice agents, assistants, call centers, accessibility, narration, and other interactive applications. It generates expressive 24 kHz mono speech across 15 languages and 18 locales, with fine-grained control over tone and delivery. Voice prompting and cloning require Microsoft-approved access and appropriate speaker consent.":
+                          - /url: /microsoft/mai-voice-2-flash
+                          - generic:
+                            - paragraph: MAI-Voice-2-Flash is a low-latency text-to-speech model from Microsoft for voice agents, assistants, call centers, accessibility, narration, and other interactive applications. It generates expressive 24 kHz mono speech across 15 languages and 18 locales, with fine-grained control over tone and delivery. Voice prompting and cloning require Microsoft-approved access and appropriate speaker consent.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "microsoft" [ref=e403]:
+                              - /url: /microsoft
+                          - generic: Jul 23, 2026
+                          - generic [ref=e404]: $15/M characters
+            - listitem [ref=e407]:
+              - generic [ref=e408] [cursor=pointer]:
+                - link "Ling-3.0-flash (free)" [ref=e409]:
+                  - /url: /inclusionai/ling-3.0-flash:free
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e410]:
+                            - /url: /inclusionai
+                            - img "Favicon for inclusionai" [ref=e414]
+                          - link "Ling-3.0-flash (free)":
+                            - /url: /inclusionai/ling-3.0-flash:free
+                          - button "Copy to clipboard" [ref=e415]
+                        - generic:
+                          - generic: 12.5M tokens
+                          - button "Tokens processed in the last 7 days" [ref=e419]
+                      - generic:
+                        - link "Ling-3.0-flash is a 124B-parameter Mixture-of-Experts (MoE) model, with approximately 5.1B parameters activated per token. The model is designed with token efficiency and production-scale agentic inference as key priorities, enabling developers to complete more useful work within constrained token, latency, and serving-cost budgets.":
+                          - /url: /inclusionai/ling-3.0-flash:free
+                          - generic:
+                            - paragraph:
+                              - emphasis: Ling-3.0-flash
+                              - text: is a
+                              - emphasis: 124B-parameter Mixture-of-Experts (MoE) model
+                              - text: ", with approximately"
+                              - emphasis: 5.1B parameters activated per token
+                              - text: . The model is designed with
+                              - emphasis: token efficiency and production-scale agentic inference
+                              - text: as key priorities, enabling developers to complete more useful work within constrained token, latency, and serving-cost budgets.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "inclusionai" [ref=e422]:
+                              - /url: /inclusionai
+                          - generic: Jul 23, 2026
+                          - generic: 262K context
+                          - generic [ref=e423]:
+                            - generic [ref=e425]: $0/M input tokens
+                            - generic [ref=e427]: $0/M output tokens
+            - listitem [ref=e428]:
+              - generic [ref=e429] [cursor=pointer]:
+                - 'link "Qwen: Qwen-Audio-3.0-TTS Flash" [ref=e430]':
+                  - /url: /qwen/qwen-audio-3.0-tts-flash
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e431]:
+                            - /url: /qwen
+                            - img "Favicon for qwen" [ref=e435]
+                          - 'link "Qwen: Qwen-Audio-3.0-TTS Flash"':
+                            - /url: /qwen/qwen-audio-3.0-tts-flash
+                          - button "Copy to clipboard" [ref=e436]
+                        - generic:
+                          - generic: 6K tokens
+                          - button "Tokens processed in the last 7 days" [ref=e440]
+                      - generic:
+                        - link "Qwen-Audio-3.0-TTS Flash is Alibaba's fast, cost-efficient text-to-speech model, generating spoken audio from text via the DashScope Speech Synthesizer API.":
+                          - /url: /qwen/qwen-audio-3.0-tts-flash
+                          - generic:
+                            - paragraph: Qwen-Audio-3.0-TTS Flash is Alibaba's fast, cost-efficient text-to-speech model, generating spoken audio from text via the DashScope Speech Synthesizer API.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "qwen" [ref=e443]:
+                              - /url: /qwen
+                          - generic: Jul 23, 2026
+                          - generic [ref=e444]: $15/M characters
+            - listitem [ref=e447]:
+              - generic [ref=e448] [cursor=pointer]:
+                - 'link "Qwen: Qwen-Audio-3.0-TTS Plus" [ref=e449]':
+                  - /url: /qwen/qwen-audio-3.0-tts-plus
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e450]:
+                            - /url: /qwen
+                            - img "Favicon for qwen" [ref=e454]
+                          - 'link "Qwen: Qwen-Audio-3.0-TTS Plus"':
+                            - /url: /qwen/qwen-audio-3.0-tts-plus
+                          - button "Copy to clipboard" [ref=e455]
+                        - generic:
+                          - generic: 5K tokens
+                          - button "Tokens processed in the last 7 days" [ref=e459]
+                      - generic:
+                        - link "Qwen-Audio-3.0-TTS Plus is Alibaba's higher-quality text-to-speech model, generating spoken audio from text via the DashScope Speech Synthesizer API.":
+                          - /url: /qwen/qwen-audio-3.0-tts-plus
+                          - generic:
+                            - paragraph: Qwen-Audio-3.0-TTS Plus is Alibaba's higher-quality text-to-speech model, generating spoken audio from text via the DashScope Speech Synthesizer API.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "qwen" [ref=e462]:
+                              - /url: /qwen
+                          - generic: Jul 23, 2026
+                          - generic [ref=e463]: $20/M characters
+            - listitem [ref=e466]:
+              - generic [ref=e467] [cursor=pointer]:
+                - 'link "xAI: Grok STT 1.0" [ref=e468]':
+                  - /url: /x-ai/grok-stt-1.0
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e469]:
+                            - /url: /x-ai
+                            - img "Favicon for x-ai" [ref=e473]
+                          - 'link "xAI: Grok STT 1.0"':
+                            - /url: /x-ai/grok-stt-1.0
+                          - button "Copy to clipboard" [ref=e474]
+                        - generic:
+                          - generic: 99K characters
+                          - button "Characters transcribed in the last 7 days" [ref=e478]
+                      - generic:
+                        - link "Grok STT is xAI's speech-to-text model, available via the REST /v1/stt endpoint. It supports transcription with word-level timestamps, optional speaker diarization, and multichannel audio.":
+                          - /url: /x-ai/grok-stt-1.0
+                          - generic:
+                            - paragraph: Grok STT is xAI's speech-to-text model, available via the REST /v1/stt endpoint. It supports transcription with word-level timestamps, optional speaker diarization, and multichannel audio.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "x-ai" [ref=e481]:
+                              - /url: /x-ai
+                          - generic: Jul 23, 2026
+                          - generic [ref=e482]: $0.10/hour
+            - listitem [ref=e485]:
+              - generic [ref=e486] [cursor=pointer]:
+                - 'link "Poolside: Laguna S 2.1 (free)" [ref=e487]':
+                  - /url: /poolside/laguna-s-2.1:free
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e488]:
+                            - /url: /poolside
+                            - img "Favicon for poolside" [ref=e492]
+                          - 'link "Poolside: Laguna S 2.1 (free)"':
+                            - /url: /poolside/laguna-s-2.1:free
+                          - button "Copy to clipboard" [ref=e493]
+                        - generic:
+                          - generic: 117B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e497]
+                      - generic [ref=e502]:
+                        - button [ref=e503]:
+                          - 'generic "Ranked at #36 in Programming category" [ref=e504]': Programming (#36)
+                        - button [ref=e506]:
+                          - 'generic "Ranked at #44 in Science category" [ref=e507]': Science (#44)
+                      - generic:
+                        - link:
+                          - /url: /poolside/laguna-s-2.1:free
+                          - generic:
+                            - paragraph: Laguna S 2.1 is the latest coding agent model from Poolside. Laguna S 2.1 is a 118B total parameter model with 8B active parameters, scoring 70.2% on Terminal-Bench 2.1 and 40.4% on DeepSWE, making it one of the strongest coding models in its category. Open-weight under the OpenMDW-1.1 license. Laguna S 2.1 is designed for software engineering and agentic coding use cases, and you are responsible for confirming that it is appropriate for your intended application. Laguna S 2.1 is subject to the OpenMDW-1.1 License, and should be used consistently with Poolside's Acceptable Use Policy. We advise against circumventing Laguna S 2.1 safety guardrails without implementing substantially equivalent mitigations appropriate for your use case. Please report security vulnerabilities or safety concerns to security@poolside.ai. If you are using Laguna S 2.1 for free, we may use your inputs and outputs to train and improve our models.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "poolside" [ref=e509]:
+                              - /url: /poolside
+                          - generic: Jul 21, 2026
+                          - generic: 262K context
+                          - generic [ref=e510]:
+                            - generic [ref=e512]: $0/M input tokens
+                            - generic [ref=e514]: $0/M output tokens
+            - listitem [ref=e515]:
+              - generic [ref=e516] [cursor=pointer]:
+                - 'link "Poolside: Laguna S 2.1" [ref=e517]':
+                  - /url: /poolside/laguna-s-2.1
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e518]:
+                            - /url: /poolside
+                            - img "Favicon for poolside" [ref=e522]
+                          - 'link "Poolside: Laguna S 2.1"':
+                            - /url: /poolside/laguna-s-2.1
+                          - button "Copy to clipboard" [ref=e523]
+                        - generic:
+                          - generic: 45.7B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e527]
+                      - generic:
+                        - link:
+                          - /url: /poolside/laguna-s-2.1
+                          - generic:
+                            - paragraph: Laguna S 2.1 is the latest coding agent model from Poolside. Laguna S 2.1 is a 118B total parameter model with 8B active parameters, scoring 70.2% on Terminal-Bench 2.1 and 40.4% on DeepSWE, making it one of the strongest coding models in its category. Open-weight under the OpenMDW-1.1 license. Laguna S 2.1 is designed for software engineering and agentic coding use cases, and you are responsible for confirming that it is appropriate for your intended application. Laguna S 2.1 is subject to the OpenMDW-1.1 License, and should be used consistently with Poolside's Acceptable Use Policy. We advise against circumventing Laguna S 2.1 safety guardrails without implementing substantially equivalent mitigations appropriate for your use case. Please report security vulnerabilities or safety concerns to security@poolside.ai. If you are using Laguna S 2.1 for free, we may use your inputs and outputs to train and improve our models.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "poolside" [ref=e530]:
+                              - /url: /poolside
+                          - generic: Jul 21, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e531]:
+                            - generic [ref=e533]: $0.10/M input tokens
+                            - generic [ref=e535]: $0.20/M output tokens
+            - listitem [ref=e536]:
+              - generic [ref=e537] [cursor=pointer]:
+                - 'link "Google: Gemini 3.6 Flash" [ref=e538]':
+                  - /url: /google/gemini-3.6-flash
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e539]:
+                            - /url: /google
+                            - img "Favicon for google" [ref=e543]
+                          - 'link "Google: Gemini 3.6 Flash"':
+                            - /url: /google/gemini-3.6-flash
+                          - button "Copy to clipboard" [ref=e544]
+                        - generic:
+                          - generic: 75.4B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e548]
+                      - button [ref=e554]:
+                        - 'generic "Ranked at #46 in Programming category" [ref=e555]': Programming (#46)
+                      - generic:
+                        - link "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and less hedging, while reducing token use and the number of model calls needed to complete a task.":
+                          - /url: /google/gemini-3.6-flash
+                          - generic:
+                            - paragraph: Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and less hedging, while reducing token use and the number of model calls needed to complete a task.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "google" [ref=e557]:
+                              - /url: /google
+                          - generic: Jul 21, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e558]:
+                            - generic [ref=e560]: $1.50/M input tokens
+                            - generic [ref=e562]: $7.50/M output tokens
+            - listitem [ref=e563]:
+              - generic [ref=e564] [cursor=pointer]:
+                - 'link "Google: Gemini 3.5 Flash Lite" [ref=e565]':
+                  - /url: /google/gemini-3.5-flash-lite
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e566]:
+                            - /url: /google
+                            - img "Favicon for google" [ref=e570]
+                          - 'link "Google: Gemini 3.5 Flash Lite"':
+                            - /url: /google/gemini-3.5-flash-lite
+                          - button "Copy to clipboard" [ref=e571]
+                        - generic:
+                          - generic: 21.3B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e575]
+                      - generic:
+                        - link "Gemini 3.5 Flash Lite is a high-efficiency model from Google with upgraded agentic capabilities. It is suited for subagents that execute focused tasks within complex, multi-agent workflows.":
+                          - /url: /google/gemini-3.5-flash-lite
+                          - generic:
+                            - paragraph: Gemini 3.5 Flash Lite is a high-efficiency model from Google with upgraded agentic capabilities. It is suited for subagents that execute focused tasks within complex, multi-agent workflows.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "google" [ref=e578]:
+                              - /url: /google
+                          - generic: Jul 21, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e579]:
+                            - generic [ref=e581]: $0.30/M input tokens
+                            - generic [ref=e583]: $2.50/M output tokens
+            - listitem [ref=e584]:
+              - generic [ref=e585] [cursor=pointer]:
+                - 'link "Krea: Krea 2 Large" [ref=e586]':
+                  - /url: /krea/krea-2-large
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e587]:
+                            - /url: /krea
+                            - img "Favicon for krea" [ref=e591]
+                          - 'link "Krea: Krea 2 Large"':
+                            - /url: /krea/krea-2-large
+                          - button "Copy to clipboard" [ref=e592]
+                        - generic:
+                          - generic: 11.1M tokens
+                          - button "Tokens processed in the last 7 days" [ref=e596]
+                      - generic:
+                        - link "Krea 2 Large is Krea's high-capability image generation model, more than twice the size of Krea 2 Medium. Its lighter post-training gives images a rawer, more textured, and flexible character, making it particularly suited for photorealism, expressive artistic styles, motion blur, grain, and low-dynamic-range looks.":
+                          - /url: /krea/krea-2-large
+                          - generic:
+                            - paragraph: Krea 2 Large is Krea's high-capability image generation model, more than twice the size of Krea 2 Medium. Its lighter post-training gives images a rawer, more textured, and flexible character, making it particularly suited for photorealism, expressive artistic styles, motion blur, grain, and low-dynamic-range looks.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "krea" [ref=e599]:
+                              - /url: /krea
+                          - generic: Jul 21, 2026
+                          - generic [ref=e600]: from $0.06/image
+            - listitem [ref=e603]:
+              - generic [ref=e604] [cursor=pointer]:
+                - 'link "Krea: Krea 2 Medium" [ref=e605]':
+                  - /url: /krea/krea-2-medium
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e606]:
+                            - /url: /krea
+                            - img "Favicon for krea" [ref=e610]
+                          - 'link "Krea: Krea 2 Medium"':
+                            - /url: /krea/krea-2-medium
+                          - button "Copy to clipboard" [ref=e611]
+                        - generic:
+                          - generic: 4.62M tokens
+                          - button "Tokens processed in the last 7 days" [ref=e615]
+                      - generic:
+                        - link "Krea 2 Medium is Krea's balanced, cost-efficient image generation model and a practical starting point for a broad range of use cases. Its extensive post-training supports stable, consistent generations, with particular strengths in illustration, anime, painting, and other expressive artistic styles.":
+                          - /url: /krea/krea-2-medium
+                          - generic:
+                            - paragraph: Krea 2 Medium is Krea's balanced, cost-efficient image generation model and a practical starting point for a broad range of use cases. Its extensive post-training supports stable, consistent generations, with particular strengths in illustration, anime, painting, and other expressive artistic styles.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "krea" [ref=e618]:
+                              - /url: /krea
+                          - generic: Jul 21, 2026
+                          - generic [ref=e619]: from $0.03/image
+            - listitem [ref=e622]:
+              - generic [ref=e623] [cursor=pointer]:
+                - 'link "Krea: Krea 2 Medium Turbo" [ref=e624]':
+                  - /url: /krea/krea-2-medium-turbo
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e625]:
+                            - /url: /krea
+                            - img "Favicon for krea" [ref=e629]
+                          - 'link "Krea: Krea 2 Medium Turbo"':
+                            - /url: /krea/krea-2-medium-turbo
+                          - button "Copy to clipboard" [ref=e630]
+                        - generic:
+                          - generic: 16.8M tokens
+                          - button "Tokens processed in the last 7 days" [ref=e634]
+                      - generic:
+                        - link "Krea 2 Medium Turbo is a distilled, speed-focused variant of Krea 2 Medium from Krea. It is designed for rapid iteration and graphic design exploration where fast generation is the priority.":
+                          - /url: /krea/krea-2-medium-turbo
+                          - generic:
+                            - paragraph: Krea 2 Medium Turbo is a distilled, speed-focused variant of Krea 2 Medium from Krea. It is designed for rapid iteration and graphic design exploration where fast generation is the priority.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "krea" [ref=e637]:
+                              - /url: /krea
+                          - generic: Jul 21, 2026
+                          - generic [ref=e638]: from $0.015/image
+      - generic [ref=e643]:
+        - generic [ref=e644]:
+          - link [ref=e645] [cursor=pointer]:
+            - /url: /
+            - img "OpenRouter" [ref=e646]
+          - generic [ref=e647]: © 2026 OpenRouter, Inc
+        - generic [ref=e648]:
+          - heading "Product" [level=3] [ref=e649]
+          - list [ref=e650]:
+            - listitem [ref=e651]:
+              - link "Chat" [ref=e652] [cursor=pointer]:
+                - /url: /chat
+            - listitem [ref=e653]:
+              - link "Rankings" [ref=e654] [cursor=pointer]:
+                - /url: /rankings
+            - listitem [ref=e655]:
+              - link "Apps" [ref=e656] [cursor=pointer]:
+                - /url: /apps
+            - listitem [ref=e657]:
+              - link "Models" [ref=e658] [cursor=pointer]:
+                - /url: /models
+            - listitem [ref=e659]:
+              - link "Providers" [ref=e660] [cursor=pointer]:
+                - /url: /providers
+            - listitem [ref=e661]:
+              - link "Pricing" [ref=e662] [cursor=pointer]:
+                - /url: /pricing
+            - listitem [ref=e663]:
+              - link "Enterprise" [ref=e664] [cursor=pointer]:
+                - /url: /enterprise
+            - listitem [ref=e665]:
+              - link "Labs" [ref=e666] [cursor=pointer]:
+                - /url: /labs
+        - generic [ref=e667]:
+          - heading "Company" [level=3] [ref=e668]
+          - list [ref=e669]:
+            - listitem [ref=e670]:
+              - link "About" [ref=e671] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e672]:
+              - link "Blog" [ref=e673] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e674]:
+              - link "Careers Hiring" [ref=e675] [cursor=pointer]:
+                - /url: /careers
+                - text: Careers
+                - generic [ref=e676]: Hiring
+            - listitem [ref=e677]:
+              - link "Privacy" [ref=e678] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e679]:
+              - link "Terms of Service" [ref=e680] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e681]:
+              - link "Support" [ref=e682] [cursor=pointer]:
+                - /url: /support
+            - listitem [ref=e683]:
+              - link "Works With OR" [ref=e684] [cursor=pointer]:
+                - /url: /works-with-openrouter
+            - listitem [ref=e685]:
+              - link "Data" [ref=e686] [cursor=pointer]:
+                - /url: /data
+        - generic [ref=e687]:
+          - heading "Developer" [level=3] [ref=e688]
+          - list [ref=e689]:
+            - listitem [ref=e690]:
+              - link "Documentation" [ref=e691] [cursor=pointer]:
+                - /url: /docs
+            - listitem [ref=e692]:
+              - link "API Reference" [ref=e693] [cursor=pointer]:
+                - /url: /docs/api_reference/overview
+            - listitem [ref=e694]:
+              - link "SDK" [ref=e695] [cursor=pointer]:
+                - /url: /sdk
+            - listitem [ref=e696]:
+              - link "Status" [ref=e697] [cursor=pointer]:
+                - /url: https://status.openrouter.ai
+        - generic [ref=e698]:
+          - heading "Connect" [level=3] [ref=e699]
+          - list [ref=e700]:
+            - listitem [ref=e701]:
+              - link "Discord" [ref=e702] [cursor=pointer]:
+                - /url: https://discord.gg/fVyRaUDgxW
+            - listitem [ref=e703]:
+              - link "GitHub" [ref=e704] [cursor=pointer]:
+                - /url: https://github.com/OpenRouterTeam
+            - listitem [ref=e705]:
+              - link "LinkedIn" [ref=e706] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/104068329
+            - listitem [ref=e707]:
+              - link "X" [ref=e708] [cursor=pointer]:
+                - /url: https://twitter.com/openrouter
+            - listitem [ref=e709]:
+              - link "YouTube" [ref=e710] [cursor=pointer]:
+                - /url: https://www.youtube.com/@OpenRouterAI
+  - alert [ref=e711]
+  - generic:
+    - region "Notifications"

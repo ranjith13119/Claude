@@ -1,0 +1,10 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]
+    - generic [ref=e39]:
+      - generic [ref=e41]
+      - generic [ref=e643]
+  - alert [ref=e711]
+  - generic:
+    - region "Notifications"

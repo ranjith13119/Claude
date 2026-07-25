@@ -1,0 +1,1154 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e4]:
+        - link "Skip to content" [ref=e5] [cursor=pointer]:
+          - /url: "#skip"
+        - generic [ref=e6]:
+          - link [ref=e7] [cursor=pointer]:
+            - /url: /
+            - button [ref=e8]:
+              - img "OpenRouter" [ref=e11]
+          - button "Search" [ref=e14] [cursor=pointer]:
+            - generic [ref=e19]:
+              - generic [ref=e20]: ⌘
+              - generic [ref=e21]: K
+          - generic [ref=e22]:
+            - link [ref=e23] [cursor=pointer]:
+              - /url: /models
+              - button "Models" [ref=e24]
+            - link [ref=e25] [cursor=pointer]:
+              - /url: /fusion
+              - button "Fusion" [ref=e26]
+            - link [ref=e27] [cursor=pointer]:
+              - /url: /chat
+              - button "Chat" [ref=e28]
+            - link [ref=e29] [cursor=pointer]:
+              - /url: /rankings
+              - button "Rankings" [ref=e30]
+            - link [ref=e31] [cursor=pointer]:
+              - /url: /apps
+              - button "Apps" [ref=e32]
+            - link [ref=e33] [cursor=pointer]:
+              - /url: /docs/quickstart
+              - button "Docs" [ref=e34]
+            - button "Sign Up" [ref=e779] [cursor=pointer]
+    - generic [ref=e39]:
+      - generic [ref=e41]:
+        - navigation [ref=e42]:
+          - generic [ref=e44]:
+            - region [ref=e45]:
+              - generic [ref=e46]:
+                - heading [level=3] [ref=e48]:
+                  - button "Input Modalities" [expanded] [ref=e49] [cursor=pointer]
+                - region "Input Modalities" [ref=e56]:
+                  - generic [ref=e60]:
+                    - link [ref=e63] [cursor=pointer]:
+                      - /url: /models?input_modalities=text&output_modalities=text
+                      - button "Text" [ref=e64]
+                    - link [ref=e68] [cursor=pointer]:
+                      - /url: /models?input_modalities=image&output_modalities=text
+                      - button "Image" [ref=e69]
+                    - link [ref=e73] [cursor=pointer]:
+                      - /url: /models?input_modalities=file&output_modalities=text
+                      - button "File" [ref=e74]
+                    - link [ref=e78] [cursor=pointer]:
+                      - /url: /models?input_modalities=audio&output_modalities=text
+                      - button "Audio" [ref=e79]
+                    - link [ref=e83] [cursor=pointer]:
+                      - /url: /models?input_modalities=video&output_modalities=text
+                      - button "Video" [ref=e84]
+            - region [ref=e86]:
+              - heading [level=3] [ref=e89]:
+                - button "Context length" [ref=e90] [cursor=pointer]
+            - region [ref=e97]:
+              - heading [level=3] [ref=e100]:
+                - button "Prompt pricing" [ref=e101] [cursor=pointer]
+            - region [ref=e108]:
+              - heading [level=3] [ref=e111]:
+                - button "Series" [ref=e112] [cursor=pointer]
+            - region [ref=e119]:
+              - heading [level=3] [ref=e122]:
+                - button "Categories" [ref=e123] [cursor=pointer]
+            - region [ref=e131]:
+              - heading [level=3] [ref=e134]:
+                - button "Supported Parameters" [ref=e135] [cursor=pointer]
+            - region [ref=e142]:
+              - heading [level=3] [ref=e145]:
+                - button "Distillable" [ref=e146] [cursor=pointer]
+            - region [ref=e153]:
+              - heading [level=3] [ref=e156]:
+                - button "Zero Data Retention" [ref=e157] [cursor=pointer]
+            - region [ref=e164]:
+              - generic [ref=e166]:
+                - heading [level=3] [ref=e167]:
+                  - button "In-Region Routing" [ref=e168] [cursor=pointer]
+                - button "Information" [ref=e176] [cursor=pointer]
+            - region [ref=e179]:
+              - heading [level=3] [ref=e182]:
+                - button "Output pricing" [ref=e183] [cursor=pointer]
+            - region [ref=e190]:
+              - heading [level=3] [ref=e193]:
+                - button "Model age" [ref=e194] [cursor=pointer]
+            - region [ref=e201]:
+              - generic [ref=e203]:
+                - heading [level=3] [ref=e204]:
+                  - button "Tool Calling" [ref=e205] [cursor=pointer]
+                - button "Tool calling success rate (percentage of requests that complete with a tool_calls finish reason)" [ref=e213] [cursor=pointer]
+            - region [ref=e216]:
+              - heading [level=3] [ref=e218]:
+                - button "Inactive Models" [ref=e219] [cursor=pointer]
+            - region [ref=e226]:
+              - heading [level=3] [ref=e228]:
+                - button "Artificial Analysis" [ref=e229] [cursor=pointer]
+            - region [ref=e236]:
+              - heading [level=3] [ref=e238]:
+                - button "Design Arena" [ref=e239] [cursor=pointer]
+            - region [ref=e246]:
+              - heading [level=3] [ref=e248]:
+                - button "Providers" [ref=e249] [cursor=pointer]
+            - region [ref=e256]:
+              - heading [level=3] [ref=e258]:
+                - button "Model Authors" [ref=e259] [cursor=pointer]
+        - generic [ref=e268]:
+          - generic [ref=e269]:
+            - generic [ref=e270]:
+              - heading "Models" [level=1] [ref=e271]
+              - generic [ref=e272]:
+                - link "Compare" [ref=e273] [cursor=pointer]:
+                  - /url: /compare
+                - link [ref=e1538] [cursor=pointer]:
+                  - /url: /discover
+                  - text: Explore Models
+                  - generic [ref=e277]:
+                    - img "Favicon for mistralai" [ref=e1539]
+                    - img "Favicon for meta" [ref=e1540]
+            - generic [ref=e288]:
+              - textbox "Search models..." [ref=e290]
+              - combobox [ref=e291] [cursor=pointer]:
+                - generic [ref=e295]: Newest
+              - textbox [ref=e299]: newest
+              - tablist "Models display format" [ref=e302]:
+                - tab "List view" [selected] [ref=e303] [cursor=pointer]
+                - tab "Table view" [ref=e305] [cursor=pointer]
+            - tablist "Filter models by output modality" [ref=e309]:
+              - tab "All" [ref=e310] [cursor=pointer]
+              - tab "Text 343" [active] [selected] [ref=e311] [cursor=pointer]:
+                - generic [ref=e312]:
+                  - text: Text
+                  - generic [ref=e315]: "343"
+              - tab "Image 40" [ref=e316] [cursor=pointer]:
+                - generic [ref=e317]:
+                  - text: Image
+                  - generic [ref=e322]: "40"
+              - tab "Embeddings 27" [ref=e323] [cursor=pointer]:
+                - generic [ref=e324]:
+                  - text: Embeddings
+                  - generic [ref=e335]: "27"
+              - tab "Audio 4" [ref=e336] [cursor=pointer]:
+                - generic [ref=e337]:
+                  - text: Audio
+                  - generic [ref=e339]: "4"
+              - tab "Video 17" [ref=e340] [cursor=pointer]:
+                - generic [ref=e341]:
+                  - text: Video
+                  - generic [ref=e345]: "17"
+              - tab "Rerank 4" [ref=e346] [cursor=pointer]:
+                - generic [ref=e347]:
+                  - text: Rerank
+                  - generic [ref=e351]: "4"
+              - tab "Speech 15" [ref=e352] [cursor=pointer]:
+                - generic [ref=e353]:
+                  - text: Speech
+                  - generic [ref=e358]: "15"
+              - tab "Transcription 12" [ref=e359] [cursor=pointer]:
+                - generic [ref=e360]:
+                  - text: Transcription
+                  - generic [ref=e364]: "12"
+          - list [ref=e368]:
+            - listitem [ref=e842]:
+              - generic [ref=e843] [cursor=pointer]:
+                - 'link "MoonshotAI: Kimi K3" [ref=e844]':
+                  - /url: /moonshotai/kimi-k3
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e845]:
+                            - /url: /moonshotai
+                            - img "Favicon for moonshotai" [ref=e849]
+                          - 'link "MoonshotAI: Kimi K3"':
+                            - /url: /moonshotai/kimi-k3
+                          - button "Copy to clipboard" [ref=e850]
+                        - generic:
+                          - generic: 1.06T tokens
+                          - button "Tokens processed in the last 7 days" [ref=e854]
+                      - generic [ref=e859]:
+                        - button [ref=e860]:
+                          - 'generic "Ranked at #30 in Academia category" [ref=e861]': Academia (#30)
+                        - button [ref=e863]:
+                          - 'generic "Ranked at #20 in Finance category" [ref=e864]': Finance (#20)
+                        - button [ref=e866]:
+                          - 'generic "Ranked at #45 in Legal category" [ref=e867]': Legal (#45)
+                        - button [ref=e869]:
+                          - 'generic "Ranked at #46 in SEO category" [ref=e870]': SEO (#46)
+                        - button [ref=e872]:
+                          - 'generic "Ranked at #10 in Programming category" [ref=e873]': Programming (#10)
+                        - button "+4 categories" [ref=e875]
+                      - generic:
+                        - link "Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at navigating large repositories, using tools, debugging, and iterating against images, logs, tests, and runtime feedback. Its architecture uses KDA and Attention Residuals for computational efficiency.":
+                          - /url: /moonshotai/kimi-k3
+                          - generic:
+                            - paragraph: Kimi K3 is a 2.8T parameter open-weight multimodal reasoning model from Moonshot AI. It is suited for complex coding, knowledge work, and long-horizon agentic workflows, and is particularly strong at navigating large repositories, using tools, debugging, and iterating against images, logs, tests, and runtime feedback. Its architecture uses KDA and Attention Residuals for computational efficiency.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "moonshotai" [ref=e879]:
+                              - /url: /moonshotai
+                          - generic: Jul 16, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e880]:
+                            - generic [ref=e882]: $3/M input tokens
+                            - generic [ref=e884]: $15/M output tokens
+            - listitem [ref=e885]:
+              - generic [ref=e886] [cursor=pointer]:
+                - 'link "Meta: Muse Spark 1.1" [ref=e887]':
+                  - /url: /meta/muse-spark-1.1
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e888]:
+                            - /url: /meta
+                            - img "Favicon for meta" [ref=e892]
+                          - 'link "Meta: Muse Spark 1.1"':
+                            - /url: /meta/muse-spark-1.1
+                          - button "Copy to clipboard" [ref=e893]
+                        - generic:
+                          - generic: 60.8B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e897]
+                      - button [ref=e903]:
+                        - 'generic "Ranked at #49 in Programming category" [ref=e904]': Programming (#49)
+                      - generic:
+                        - link "Muse Spark 1.1 is a multimodal reasoning model from Meta, built for agentic tasks. It accepts text, images, video, audio, and PDF documents and returns text, with a 1M-token context window. The model is designed to orchestrate multi-agent workflows, acting as either a main agent that plans and delegates or as a subagent, and generalizes zero-shot to new tools, MCP servers, and custom skills. It supports structured output, parallel function calling, built-in search with citations, and configurable reasoning effort. Meta reports strong performance on real-world coding across large codebases, computer-use workflows, and visual-to-code generation.":
+                          - /url: /meta/muse-spark-1.1
+                          - generic:
+                            - paragraph: Muse Spark 1.1 is a multimodal reasoning model from Meta, built for agentic tasks. It accepts text, images, video, audio, and PDF documents and returns text, with a 1M-token context window. The model is designed to orchestrate multi-agent workflows, acting as either a main agent that plans and delegates or as a subagent, and generalizes zero-shot to new tools, MCP servers, and custom skills. It supports structured output, parallel function calling, built-in search with citations, and configurable reasoning effort. Meta reports strong performance on real-world coding across large codebases, computer-use workflows, and visual-to-code generation.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "meta" [ref=e906]:
+                              - /url: /meta
+                          - generic: Jul 16, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e907]:
+                            - generic [ref=e909]: $1.25/M input tokens
+                            - generic [ref=e911]: $4.25/M output tokens
+            - listitem [ref=e912]:
+              - generic [ref=e913] [cursor=pointer]:
+                - 'link "Kwaipilot: KAT-Coder-Air V2.5" [ref=e914]':
+                  - /url: /kwaipilot/kat-coder-air-v2.5
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e915]:
+                            - /url: /kwaipilot
+                            - img "Favicon for kwaipilot" [ref=e919]
+                          - 'link "Kwaipilot: KAT-Coder-Air V2.5"':
+                            - /url: /kwaipilot/kat-coder-air-v2.5
+                          - button "Copy to clipboard" [ref=e920]
+                        - generic:
+                          - generic: 3.69B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e924]
+                      - generic:
+                        - link "KAT-Coder-Air V2.5 is a flagship-level Agentic Coding model that can directly hand over an entire issue or an entire business workflow to it, allowing it to autonomously locate and make modifications, and complete the entire process in the actual repository. At the same time, it seamlessly integrates multiple experts to fully retain the front-end aesthetic generation capability of V2.":
+                          - /url: /kwaipilot/kat-coder-air-v2.5
+                          - generic:
+                            - paragraph: KAT-Coder-Air V2.5 is a flagship-level Agentic Coding model that can directly hand over an entire issue or an entire business workflow to it, allowing it to autonomously locate and make modifications, and complete the entire process in the actual repository. At the same time, it seamlessly integrates multiple experts to fully retain the front-end aesthetic generation capability of V2.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "kwaipilot" [ref=e927]:
+                              - /url: /kwaipilot
+                          - generic: Jul 11, 2026
+                          - generic: 256K context
+                          - generic [ref=e928]:
+                            - generic [ref=e930]: $0.15/M input tokens
+                            - generic [ref=e932]: $0.60/M output tokens
+            - listitem [ref=e933]:
+              - generic [ref=e934] [cursor=pointer]:
+                - 'link "Kwaipilot: KAT-Coder-Pro V2.5" [ref=e935]':
+                  - /url: /kwaipilot/kat-coder-pro-v2.5
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e936]:
+                            - /url: /kwaipilot
+                            - img "Favicon for kwaipilot" [ref=e940]
+                          - 'link "Kwaipilot: KAT-Coder-Pro V2.5"':
+                            - /url: /kwaipilot/kat-coder-pro-v2.5
+                          - button "Copy to clipboard" [ref=e941]
+                        - generic:
+                          - generic: 2.21B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e945]
+                      - generic:
+                        - link "KAT-Coder-Pro V2.5 is a flagship-level Agentic Coding model that can directly hand over an entire issue or an entire business workflow to it, allowing it to autonomously locate and make modifications, and complete the entire process in the actual repository. At the same time, it seamlessly integrates multiple experts to fully retain the front-end aesthetic generation capability of V2.":
+                          - /url: /kwaipilot/kat-coder-pro-v2.5
+                          - generic:
+                            - paragraph: KAT-Coder-Pro V2.5 is a flagship-level Agentic Coding model that can directly hand over an entire issue or an entire business workflow to it, allowing it to autonomously locate and make modifications, and complete the entire process in the actual repository. At the same time, it seamlessly integrates multiple experts to fully retain the front-end aesthetic generation capability of V2.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "kwaipilot" [ref=e948]:
+                              - /url: /kwaipilot
+                          - generic: Jul 11, 2026
+                          - generic: 256K context
+                          - generic [ref=e949]:
+                            - generic [ref=e951]: $0.74/M input tokens
+                            - generic [ref=e953]: $2.96/M output tokens
+            - listitem [ref=e954]:
+              - generic [ref=e955] [cursor=pointer]:
+                - 'link "OpenAI: GPT-5.6 Luna Pro" [ref=e956]':
+                  - /url: /openai/gpt-5.6-luna-pro
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e957]:
+                            - /url: /openai
+                            - img "Favicon for openai" [ref=e961]
+                          - 'link "OpenAI: GPT-5.6 Luna Pro"':
+                            - /url: /openai/gpt-5.6-luna-pro
+                          - button "Copy to clipboard" [ref=e962]
+                        - generic:
+                          - generic: 51.5B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e966]
+                      - generic:
+                        - 'link "GPT-5.6 Luna Pro is the same underlying model as GPT-5.6 Luna, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Learn more in OpenAI''s docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode"':
+                          - /url: /openai/gpt-5.6-luna-pro
+                          - generic:
+                            - paragraph:
+                              - text: GPT-5.6 Luna Pro is the same underlying model as GPT-5.6 Luna, served with
+                              - code: reasoning.mode
+                              - text: set to
+                              - code: pro
+                              - text: "for higher-quality responses on complex tasks. Learn more in OpenAI's docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "openai" [ref=e969]:
+                              - /url: /openai
+                          - generic: Jul 9, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e970]:
+                            - generic [ref=e972]: $1/M input tokens
+                            - generic [ref=e974]: $6/M output tokens
+            - listitem [ref=e1019]:
+              - generic [ref=e1020] [cursor=pointer]:
+                - 'link "OpenAI: GPT-5.6 Luna" [ref=e1021]':
+                  - /url: /openai/gpt-5.6-luna
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1022]:
+                            - /url: /openai
+                            - img "Favicon for openai" [ref=e1026]
+                          - 'link "OpenAI: GPT-5.6 Luna"':
+                            - /url: /openai/gpt-5.6-luna
+                          - button "Copy to clipboard" [ref=e1027]
+                        - generic:
+                          - generic: 353B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1031]
+                      - generic [ref=e1036]:
+                        - button [ref=e1037]:
+                          - 'generic "Ranked at #14 in Academia category" [ref=e1038]': Academia (#14)
+                        - button [ref=e1040]:
+                          - 'generic "Ranked at #24 in Finance category" [ref=e1041]': Finance (#24)
+                        - button [ref=e1043]:
+                          - 'generic "Ranked at #29 in Legal category" [ref=e1044]': Legal (#29)
+                        - button [ref=e1046]:
+                          - 'generic "Ranked at #22 in Marketing category" [ref=e1047]': Marketing (#22)
+                        - button [ref=e1049]:
+                          - 'generic "Ranked at #24 in Programming category" [ref=e1050]': Programming (#24)
+                        - button "+4 categories" [ref=e1052]
+                      - generic:
+                        - link "GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.":
+                          - /url: /openai/gpt-5.6-luna
+                          - generic:
+                            - paragraph: GPT-5.6 Luna is a fast, cost-efficient model in OpenAI's GPT-5.6 series. It is suited for high-volume, latency-sensitive tasks such as chat, classification, and lightweight agentic workflows, providing capable reasoning for its price tier.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "openai" [ref=e1056]:
+                              - /url: /openai
+                          - generic: Jul 9, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e1057]:
+                            - generic [ref=e1059]: $1/M input tokens
+                            - generic [ref=e1061]: $6/M output tokens
+            - listitem [ref=e1062]:
+              - generic [ref=e1063] [cursor=pointer]:
+                - 'link "OpenAI: GPT-5.6 Terra Pro" [ref=e1064]':
+                  - /url: /openai/gpt-5.6-terra-pro
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1065]:
+                            - /url: /openai
+                            - img "Favicon for openai" [ref=e1069]
+                          - 'link "OpenAI: GPT-5.6 Terra Pro"':
+                            - /url: /openai/gpt-5.6-terra-pro
+                          - button "Copy to clipboard" [ref=e1070]
+                        - generic:
+                          - generic: 18.9B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1074]
+                      - generic:
+                        - 'link "GPT-5.6 Terra Pro is the same underlying model as GPT-5.6 Terra, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Learn more in OpenAI''s docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode"':
+                          - /url: /openai/gpt-5.6-terra-pro
+                          - generic:
+                            - paragraph:
+                              - text: GPT-5.6 Terra Pro is the same underlying model as GPT-5.6 Terra, served with
+                              - code: reasoning.mode
+                              - text: set to
+                              - code: pro
+                              - text: "for higher-quality responses on complex tasks. Learn more in OpenAI's docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "openai" [ref=e1077]:
+                              - /url: /openai
+                          - generic: Jul 9, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e1078]:
+                            - generic [ref=e1080]: $2.50/M input tokens
+                            - generic [ref=e1082]: $15/M output tokens
+            - listitem [ref=e1083]:
+              - generic [ref=e1084] [cursor=pointer]:
+                - 'link "OpenAI: GPT-5.6 Terra" [ref=e1085]':
+                  - /url: /openai/gpt-5.6-terra
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1086]:
+                            - /url: /openai
+                            - img "Favicon for openai" [ref=e1090]
+                          - 'link "OpenAI: GPT-5.6 Terra"':
+                            - /url: /openai/gpt-5.6-terra
+                          - button "Copy to clipboard" [ref=e1091]
+                        - generic:
+                          - generic: 184B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1095]
+                      - generic [ref=e1100]:
+                        - button [ref=e1101]:
+                          - 'generic "Ranked at #21 in Academia category" [ref=e1102]': Academia (#21)
+                        - button [ref=e1104]:
+                          - 'generic "Ranked at #50 in Finance category" [ref=e1105]': Finance (#50)
+                        - button [ref=e1107]:
+                          - 'generic "Ranked at #50 in Legal category" [ref=e1108]': Legal (#50)
+                        - button [ref=e1110]:
+                          - 'generic "Ranked at #29 in Marketing category" [ref=e1111]': Marketing (#29)
+                        - button [ref=e1113]:
+                          - 'generic "Ranked at #19 in SEO category" [ref=e1114]': SEO (#19)
+                        - button "+4 categories" [ref=e1116]
+                      - generic:
+                        - link "GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost of Sol.":
+                          - /url: /openai/gpt-5.6-terra
+                          - generic:
+                            - paragraph: GPT-5.6 Terra is a balanced model in OpenAI's GPT-5.6 series, positioned between the flagship Sol tier and the cost-efficient Luna tier. It is suited for everyday coding, reasoning, and agentic tasks where capability and cost need to be balanced, offering strong performance at roughly half the cost of Sol.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "openai" [ref=e1120]:
+                              - /url: /openai
+                          - generic: Jul 9, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e1121]:
+                            - generic [ref=e1123]: $2.50/M input tokens
+                            - generic [ref=e1125]: $15/M output tokens
+            - listitem [ref=e1126]:
+              - generic [ref=e1127] [cursor=pointer]:
+                - 'link "OpenAI: GPT-5.6 Sol Pro" [ref=e1128]':
+                  - /url: /openai/gpt-5.6-sol-pro
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1129]:
+                            - /url: /openai
+                            - img "Favicon for openai" [ref=e1133]
+                          - 'link "OpenAI: GPT-5.6 Sol Pro"':
+                            - /url: /openai/gpt-5.6-sol-pro
+                          - button "Copy to clipboard" [ref=e1134]
+                        - generic:
+                          - generic: 56.7B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1138]
+                      - generic:
+                        - 'link "GPT-5.6 Sol Pro is the same underlying model as GPT-5.6 Sol, served with reasoning.mode set to pro for higher-quality responses on complex tasks. Learn more in OpenAI''s docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode"':
+                          - /url: /openai/gpt-5.6-sol-pro
+                          - generic:
+                            - paragraph:
+                              - text: GPT-5.6 Sol Pro is the same underlying model as GPT-5.6 Sol, served with
+                              - code: reasoning.mode
+                              - text: set to
+                              - code: pro
+                              - text: "for higher-quality responses on complex tasks. Learn more in OpenAI's docs: https://developers.openai.com/api/docs/guides/reasoning#reasoning-mode"
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "openai" [ref=e1141]:
+                              - /url: /openai
+                          - generic: Jul 9, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e1142]:
+                            - generic [ref=e1144]: $5/M input tokens
+                            - generic [ref=e1146]: $30/M output tokens
+            - listitem [ref=e1147]:
+              - generic [ref=e1148] [cursor=pointer]:
+                - 'link "OpenAI: GPT-5.6 Sol" [ref=e1149]':
+                  - /url: /openai/gpt-5.6-sol
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1150]:
+                            - /url: /openai
+                            - img "Favicon for openai" [ref=e1154]
+                          - 'link "OpenAI: GPT-5.6 Sol"':
+                            - /url: /openai/gpt-5.6-sol
+                          - button "Copy to clipboard" [ref=e1155]
+                        - generic:
+                          - generic: 596B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1159]
+                      - generic [ref=e1164]:
+                        - button [ref=e1165]:
+                          - 'generic "Ranked at #20 in Academia category" [ref=e1166]': Academia (#20)
+                        - button [ref=e1168]:
+                          - 'generic "Ranked at #44 in Finance category" [ref=e1169]': Finance (#44)
+                        - button [ref=e1171]:
+                          - 'generic "Ranked at #34 in Health category" [ref=e1172]': Health (#34)
+                        - button [ref=e1174]:
+                          - 'generic "Ranked at #46 in Marketing category" [ref=e1175]': Marketing (#46)
+                        - button [ref=e1177]:
+                          - 'generic "Ranked at #16 in Programming category" [ref=e1178]': Programming (#16)
+                        - button "+3 categories" [ref=e1180]
+                      - generic:
+                        - link "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.":
+                          - /url: /openai/gpt-5.6-sol
+                          - generic:
+                            - paragraph: GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "openai" [ref=e1184]:
+                              - /url: /openai
+                          - generic: Jul 9, 2026
+                          - generic: 1.05M context
+                          - generic [ref=e1185]:
+                            - generic [ref=e1187]: $5/M input tokens
+                            - generic [ref=e1189]: $30/M output tokens
+            - listitem [ref=e1190]:
+              - generic [ref=e1191] [cursor=pointer]:
+                - 'link "xAI: Grok 4.5" [ref=e1192]':
+                  - /url: /x-ai/grok-4.5
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1193]:
+                            - /url: /x-ai
+                            - img "Favicon for x-ai" [ref=e1197]
+                          - 'link "xAI: Grok 4.5"':
+                            - /url: /x-ai/grok-4.5
+                          - button "Copy to clipboard" [ref=e1198]
+                        - generic:
+                          - generic: 478B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1202]
+                      - generic [ref=e1207]:
+                        - button [ref=e1208]:
+                          - 'generic "Ranked at #39 in Academia category" [ref=e1209]': Academia (#39)
+                        - button [ref=e1211]:
+                          - 'generic "Ranked at #17 in Finance category" [ref=e1212]': Finance (#17)
+                        - button [ref=e1214]:
+                          - 'generic "Ranked at #33 in Health category" [ref=e1215]': Health (#33)
+                        - button [ref=e1217]:
+                          - 'generic "Ranked at #23 in Legal category" [ref=e1218]': Legal (#23)
+                        - button [ref=e1220]:
+                          - 'generic "Ranked at #42 in Marketing category" [ref=e1221]': Marketing (#42)
+                        - button "+5 categories" [ref=e1223]
+                      - generic:
+                        - link "Grok 4.5 is SpaceXAI's smartest model with frontier performance on coding, knowledge work, and STEM.":
+                          - /url: /x-ai/grok-4.5
+                          - generic:
+                            - paragraph: Grok 4.5 is SpaceXAI's smartest model with frontier performance on coding, knowledge work, and STEM.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "x-ai" [ref=e1227]:
+                              - /url: /x-ai
+                          - generic: Jul 8, 2026
+                          - generic: 500K context
+                          - generic [ref=e1228]:
+                            - generic [ref=e1230]: $2/M input tokens
+                            - generic [ref=e1232]: $6/M output tokens
+            - listitem [ref=e1233]:
+              - generic [ref=e1234] [cursor=pointer]:
+                - 'link "xAI: Grok Latest" [ref=e1235]':
+                  - /url: /~x-ai/grok-latest
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1236]:
+                            - /url: /x-ai
+                            - generic [ref=e1237]:
+                              - img "Favicon for x-ai" [ref=e1241]
+                              - img "OpenRouter latest alias" [ref=e1242]:
+                                - img "OpenRouter" [ref=e1243]
+                          - 'link "xAI: Grok Latest"':
+                            - /url: /~x-ai/grok-latest
+                          - button "Copy to clipboard" [ref=e1245]
+                      - generic:
+                        - link "This model always redirects to the latest Grok model from xAI.":
+                          - /url: /~x-ai/grok-latest
+                          - generic:
+                            - paragraph: This model always redirects to the latest Grok model from xAI.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "x-ai" [ref=e1248]:
+                              - /url: /x-ai
+                          - generic: Jul 8, 2026
+                          - generic: 500K context
+                          - generic [ref=e1249]:
+                            - generic [ref=e1251]: $2/M input tokens
+                            - generic [ref=e1253]: $6/M output tokens
+            - listitem [ref=e1254]:
+              - generic [ref=e1255] [cursor=pointer]:
+                - 'link "AionLabs: Aion-3.0-Mini" [ref=e1256]':
+                  - /url: /aion-labs/aion-3.0-mini
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1257]:
+                            - /url: /aion-labs
+                            - img "Favicon for aion-labs" [ref=e1261]
+                          - 'link "AionLabs: Aion-3.0-Mini"':
+                            - /url: /aion-labs/aion-3.0-mini
+                          - button "Copy to clipboard" [ref=e1262]
+                        - generic:
+                          - generic: 2.52B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1266]
+                      - generic:
+                        - link "Aion-3.0 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the DeepSeek family of models. It uses a collaborative generation process in which multiple specialized models each contribute to a response, producing stronger narrative structure and more compelling tension and conflict.":
+                          - /url: /aion-labs/aion-3.0-mini
+                          - generic:
+                            - paragraph: Aion-3.0 Mini is a multi-model roleplaying and storytelling system from AionLabs, built on the DeepSeek family of models. It uses a collaborative generation process in which multiple specialized models each contribute to a response, producing stronger narrative structure and more compelling tension and conflict.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "aion-labs" [ref=e1269]:
+                              - /url: /aion-labs
+                          - generic: Jul 7, 2026
+                          - generic: 131K context
+                          - generic [ref=e1270]:
+                            - generic [ref=e1272]: $0.70/M input tokens
+                            - generic [ref=e1274]: $1.40/M output tokens
+            - listitem [ref=e1275]:
+              - generic [ref=e1276] [cursor=pointer]:
+                - 'link "AionLabs: Aion-3.0" [ref=e1277]':
+                  - /url: /aion-labs/aion-3.0
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1278]:
+                            - /url: /aion-labs
+                            - img "Favicon for aion-labs" [ref=e1282]
+                          - 'link "AionLabs: Aion-3.0"':
+                            - /url: /aion-labs/aion-3.0
+                          - button "Copy to clipboard" [ref=e1283]
+                        - generic:
+                          - generic: 7.17B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1287]
+                      - generic:
+                        - link "Aion-3.0 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It uses a collaborative generation process in which multiple specialized models each contribute to a response, producing stronger narrative structure and more compelling tension and conflict.":
+                          - /url: /aion-labs/aion-3.0
+                          - generic:
+                            - paragraph: Aion-3.0 is a multi-model roleplaying and storytelling system from AionLabs, built on the GLM family of models. It uses a collaborative generation process in which multiple specialized models each contribute to a response, producing stronger narrative structure and more compelling tension and conflict.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "aion-labs" [ref=e1290]:
+                              - /url: /aion-labs
+                          - generic: Jul 7, 2026
+                          - generic: 131K context
+                          - generic [ref=e1291]:
+                            - generic [ref=e1293]: $3/M input tokens
+                            - generic [ref=e1295]: $6/M output tokens
+            - listitem [ref=e1296]:
+              - generic [ref=e1297] [cursor=pointer]:
+                - 'link "Tencent: Hy3" [ref=e1298]':
+                  - /url: /tencent/hy3
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1299]:
+                            - /url: /tencent
+                            - img "Favicon for tencent" [ref=e1303]
+                          - 'link "Tencent: Hy3"':
+                            - /url: /tencent/hy3
+                          - button "Copy to clipboard" [ref=e1304]
+                        - generic:
+                          - generic: 2T tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1308]
+                      - generic [ref=e1313]:
+                        - button [ref=e1314]:
+                          - 'generic "Ranked at #11 in Academia category" [ref=e1315]': Academia (#11)
+                        - button [ref=e1317]:
+                          - 'generic "Ranked at #19 in Finance category" [ref=e1318]': Finance (#19)
+                        - button [ref=e1320]:
+                          - 'generic "Ranked at #42 in Health category" [ref=e1321]': Health (#42)
+                        - button [ref=e1323]:
+                          - 'generic "Ranked at #22 in Legal category" [ref=e1324]': Legal (#22)
+                        - button [ref=e1326]:
+                          - 'generic "Ranked at #12 in Marketing category" [ref=e1327]': Marketing (#12)
+                        - button "+6 categories" [ref=e1329]
+                      - generic:
+                        - 'link "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort: a direct no-think mode by default, plus low and high chain-of-thought modes for complex math, coding, and multi-step problems. With a 256K context window, Hy3 targets long-horizon tasks, including improved coreference resolution, multi-turn constraint tracking, and stable tool-calling that generalizes across agent scaffoldings. Tencent positions it as a reliable, cost-effective option across coding, document processing, financial analysis, game development, and frontend design, with a strong emphasis on grounded, anti-hallucination behavior that answers when grounded and flags when evidence is missing rather than fabricating."':
+                          - /url: /tencent/hy3
+                          - generic:
+                            - paragraph: "Hy3 is a 295B-parameter Mixture-of-Experts model from Tencent (21B active, 192 experts with top-8 routing) built for reasoning, agentic workflows, and real-world production use. It supports a configurable reasoning effort: a direct no-think mode by default, plus low and high chain-of-thought modes for complex math, coding, and multi-step problems. With a 256K context window, Hy3 targets long-horizon tasks, including improved coreference resolution, multi-turn constraint tracking, and stable tool-calling that generalizes across agent scaffoldings. Tencent positions it as a reliable, cost-effective option across coding, document processing, financial analysis, game development, and frontend design, with a strong emphasis on grounded, anti-hallucination behavior that answers when grounded and flags when evidence is missing rather than fabricating."
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "tencent" [ref=e1333]:
+                              - /url: /tencent
+                          - generic: Jul 6, 2026
+                          - generic: 262K context
+                          - generic [ref=e1334]:
+                            - generic [ref=e1336]: $0.1288/M input tokens
+                            - generic [ref=e1338]: $0.5336/M output tokens
+            - listitem [ref=e1339]:
+              - generic [ref=e1340] [cursor=pointer]:
+                - 'link "Poolside: Laguna XS 2.1 (free)" [ref=e1341]':
+                  - /url: /poolside/laguna-xs-2.1:free
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1342]:
+                            - /url: /poolside
+                            - img "Favicon for poolside" [ref=e1346]
+                          - 'link "Poolside: Laguna XS 2.1 (free)"':
+                            - /url: /poolside/laguna-xs-2.1:free
+                          - button "Copy to clipboard" [ref=e1347]
+                        - generic:
+                          - generic: 127B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1351]
+                      - generic [ref=e1356]:
+                        - button [ref=e1357]:
+                          - 'generic "Ranked at #27 in Programming category" [ref=e1358]': Programming (#27)
+                        - button [ref=e1360]:
+                          - 'generic "Ranked at #47 in Science category" [ref=e1361]': Science (#47)
+                      - generic:
+                        - link:
+                          - /url: /poolside/laguna-xs-2.1:free
+                          - generic:
+                            - paragraph: Laguna XS 2.1 is the latest coding agent model in the 33B-A3B category from Poolside and a step forward from their Laguna XS.2 model (released in April 2026). It combines tool calling and reasoning capabilities with a compact footprint, offering a 256K context window and up to 32K output tokens. Quantized to FP8 for fast, cost-efficient agentic coding workflows. Laguna XS 2.1 is designed for software engineering and agentic coding use cases, and you are responsible for confirming that it is appropriate for your intended application. Laguna XS 2.1 is subject to the OpenMDW-1.1 License, and should be used consistently with Poolside's Acceptable Use Policy. We advise against circumventing Laguna XS 2.1 safety guardrails without implementing substantially equivalent mitigations appropriate for your use case. Please report security vulnerabilities or safety concerns to security@poolside.ai. If you are using Laguna XS 2.1 for free, we may use your inputs and outputs to train and improve our models.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "poolside" [ref=e1363]:
+                              - /url: /poolside
+                          - generic: Jul 2, 2026
+                          - generic: 262K context
+                          - generic [ref=e1364]:
+                            - generic [ref=e1366]: $0/M input tokens
+                            - generic [ref=e1368]: $0/M output tokens
+            - listitem [ref=e1369]:
+              - generic [ref=e1370] [cursor=pointer]:
+                - 'link "Poolside: Laguna XS 2.1" [ref=e1371]':
+                  - /url: /poolside/laguna-xs-2.1
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1372]:
+                            - /url: /poolside
+                            - img "Favicon for poolside" [ref=e1376]
+                          - 'link "Poolside: Laguna XS 2.1"':
+                            - /url: /poolside/laguna-xs-2.1
+                          - button "Copy to clipboard" [ref=e1377]
+                        - generic:
+                          - generic: 8.04B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1381]
+                      - generic:
+                        - link:
+                          - /url: /poolside/laguna-xs-2.1
+                          - generic:
+                            - paragraph: Laguna XS 2.1 is the latest coding agent model in the 33B-A3B category from Poolside and a step forward from their Laguna XS.2 model (released in April 2026). It combines tool calling and reasoning capabilities with a compact footprint, offering a 256K context window and up to 32K output tokens. Quantized to FP8 for fast, cost-efficient agentic coding workflows. Laguna XS 2.1 is designed for software engineering and agentic coding use cases, and you are responsible for confirming that it is appropriate for your intended application. Laguna XS 2.1 is subject to the OpenMDW-1.1 License, and should be used consistently with Poolside's Acceptable Use Policy. We advise against circumventing Laguna XS 2.1 safety guardrails without implementing substantially equivalent mitigations appropriate for your use case. Please report security vulnerabilities or safety concerns to security@poolside.ai. If you are using Laguna XS 2.1 for free, we may use your inputs and outputs to train and improve our models.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "poolside" [ref=e1384]:
+                              - /url: /poolside
+                          - generic: Jul 2, 2026
+                          - generic: 262K context
+                          - generic [ref=e1385]:
+                            - generic [ref=e1387]: $0.06/M input tokens
+                            - generic [ref=e1389]: $0.12/M output tokens
+            - listitem [ref=e1390]:
+              - generic [ref=e1391] [cursor=pointer]:
+                - 'link "Anthropic: Claude Sonnet 5" [ref=e1392]':
+                  - /url: /anthropic/claude-sonnet-5
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1393]:
+                            - /url: /anthropic
+                            - img "Favicon for anthropic" [ref=e1397]
+                          - 'link "Anthropic: Claude Sonnet 5"':
+                            - /url: /anthropic/claude-sonnet-5
+                          - button "Copy to clipboard" [ref=e1398]
+                        - generic:
+                          - generic: 1.28T tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1402]
+                      - generic [ref=e1407]:
+                        - button [ref=e1408]:
+                          - 'generic "Ranked at #26 in Academia category" [ref=e1409]': Academia (#26)
+                        - button [ref=e1411]:
+                          - 'generic "Ranked at #9 in Finance category" [ref=e1412]': Finance (#9)
+                        - button [ref=e1414]:
+                          - 'generic "Ranked at #28 in Health category" [ref=e1415]': Health (#28)
+                        - button [ref=e1417]:
+                          - 'generic "Ranked at #20 in Legal category" [ref=e1418]': Legal (#20)
+                        - button [ref=e1420]:
+                          - 'generic "Ranked at #21 in Marketing category" [ref=e1421]': Marketing (#21)
+                        - button "+6 categories" [ref=e1423]
+                      - generic:
+                        - link "Sonnet 5 is Anthropic's most capable Sonnet-class model, with frontier performance across coding, agents, and professional work. It supports adaptive thinking with selectable reasoning effort levels (low, medium, high, max, and x-high), a 1M-token context window, and text, image, and file inputs. Sonnet 5 uses an updated tokenizer and includes real-time cyber safeguards that block certain high-risk dual-use activities.":
+                          - /url: /anthropic/claude-sonnet-5
+                          - generic:
+                            - paragraph: Sonnet 5 is Anthropic's most capable Sonnet-class model, with frontier performance across coding, agents, and professional work. It supports adaptive thinking with selectable reasoning effort levels (low, medium, high, max, and x-high), a 1M-token context window, and text, image, and file inputs. Sonnet 5 uses an updated tokenizer and includes real-time cyber safeguards that block certain high-risk dual-use activities.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "anthropic" [ref=e1427]:
+                              - /url: /anthropic
+                          - generic: Jun 30, 2026
+                          - generic: 1M context
+                          - generic [ref=e1428]:
+                            - generic [ref=e1430]: $2/M input tokens
+                            - generic [ref=e1432]: $10/M output tokens
+            - listitem [ref=e1433]:
+              - generic [ref=e1434] [cursor=pointer]:
+                - 'link "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)" [ref=e1435]':
+                  - /url: /google/gemini-3.1-flash-lite-image
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1436]:
+                            - /url: /google
+                            - img "Favicon for google" [ref=e1440]
+                          - 'link "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)"':
+                            - /url: /google/gemini-3.1-flash-lite-image
+                          - button "Copy to clipboard" [ref=e1441]
+                        - generic:
+                          - generic: 2.89B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1445]
+                      - generic:
+                        - link:
+                          - /url: /google/gemini-3.1-flash-lite-image
+                          - generic:
+                            - paragraph: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image) is Google's fastest, most cost-efficient Gemini image model, built for high-velocity developer pipelines and rapid-fire visual exploration. It delivers text-to-image generation in roughly 4 seconds — about 2.7× faster than Gemini 3.1 Flash Image — while keeping the character consistency, precise editing, and real-world knowledge of the Nano Banana family. A single drop-in API handles text-to-image, image editing, and multi-image composition. As a multimodal model it also returns text alongside images. Outputs are generated at 1K resolution across 14 aspect ratios and carry an invisible SynthID watermark so they can be identified as AI-generated. Positioned as the best balance of quality and speed in the Nano Banana 2 line, it lets you generate thousands of images at a fraction of the cost of heavier production models — ideal for prototyping, real-time apps, and visual workflows at scale.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "google" [ref=e1448]:
+                              - /url: /google
+                          - generic: Jun 30, 2026
+                          - generic: 66K context
+                          - generic [ref=e1449]:
+                            - generic [ref=e1451]: $0.25/M input tokens
+                            - generic [ref=e1453]: $1.50/M output tokens
+            - listitem [ref=e1454]:
+              - generic [ref=e1455] [cursor=pointer]:
+                - 'link "Nex AGI: Nex-N2-Mini" [ref=e1456]':
+                  - /url: /nex-agi/nex-n2-mini
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1457]:
+                            - /url: /nex-agi
+                            - img "Favicon for nex-agi" [ref=e1461]
+                          - 'link "Nex AGI: Nex-N2-Mini"':
+                            - /url: /nex-agi/nex-n2-mini
+                          - button "Copy to clipboard" [ref=e1462]
+                        - generic:
+                          - generic: 6.7B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1466]
+                      - generic:
+                        - link "Nex-N2-Mini is an open-source agentic mixture-of-experts model from Nex AGI, the smaller sibling in the Nex-N2 series. It accepts text and image input and is built for coding, tool use, deep research, and long-horizon agentic workflows, with a 262K-token context window and native reasoning support.":
+                          - /url: /nex-agi/nex-n2-mini
+                          - generic:
+                            - paragraph: Nex-N2-Mini is an open-source agentic mixture-of-experts model from Nex AGI, the smaller sibling in the Nex-N2 series. It accepts text and image input and is built for coding, tool use, deep research, and long-horizon agentic workflows, with a 262K-token context window and native reasoning support.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "nex-agi" [ref=e1469]:
+                              - /url: /nex-agi
+                          - generic: Jun 24, 2026
+                          - generic: 262K context
+                          - generic [ref=e1470]:
+                            - generic [ref=e1472]: $0.025/M input tokens
+                            - generic [ref=e1474]: $0.10/M output tokens
+            - listitem [ref=e1475]:
+              - generic [ref=e1476] [cursor=pointer]:
+                - 'link "Sakana: Fugu Ultra" [ref=e1477]':
+                  - /url: /sakana/fugu-ultra
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1478]:
+                            - /url: /sakana
+                            - img "Favicon for sakana" [ref=e1482]
+                          - 'link "Sakana: Fugu Ultra"':
+                            - /url: /sakana/fugu-ultra
+                          - button "Copy to clipboard" [ref=e1483]
+                        - generic:
+                          - generic: 2.84B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1487]
+                      - generic:
+                        - 'link "Fugu Ultra is the higher-performance model in Sakana AI''s Fugu family. Rather than a single monolithic model, Fugu is a learned multi-agent orchestration system: a language model trained to route tasks across a swappable pool of underlying models and to recursively call instances of itself. Fugu Ultra prioritizes answer quality on complex, multi-step reasoning, coding, and agentic workflows. It supports configurable reasoning effort, tool calling, and built-in web search. Orchestration tokens consumed by the system are billed as standard input/output tokens."':
+                          - /url: /sakana/fugu-ultra
+                          - generic:
+                            - paragraph: "Fugu Ultra is the higher-performance model in Sakana AI's Fugu family. Rather than a single monolithic model, Fugu is a learned multi-agent orchestration system: a language model trained to route tasks across a swappable pool of underlying models and to recursively call instances of itself. Fugu Ultra prioritizes answer quality on complex, multi-step reasoning, coding, and agentic workflows. It supports configurable reasoning effort, tool calling, and built-in web search. Orchestration tokens consumed by the system are billed as standard input/output tokens."
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "sakana" [ref=e1490]:
+                              - /url: /sakana
+                          - generic: Jun 24, 2026
+                          - generic: 1M context
+                          - generic [ref=e1491]:
+                            - generic [ref=e1493]: $5/M input tokens
+                            - generic [ref=e1495]: $30/M output tokens
+            - listitem [ref=e1496]:
+              - generic [ref=e1497] [cursor=pointer]:
+                - 'link "Google: Nano Banana 2 (Gemini 3.1 Flash Image)" [ref=e1498]':
+                  - /url: /google/gemini-3.1-flash-image
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1499]:
+                            - /url: /google
+                            - img "Favicon for google" [ref=e1503]
+                          - 'link "Google: Nano Banana 2 (Gemini 3.1 Flash Image)"':
+                            - /url: /google/gemini-3.1-flash-image
+                          - button "Copy to clipboard" [ref=e1504]
+                        - generic:
+                          - generic: 3.4B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1508]
+                      - generic:
+                        - link "Gemini 3.1 Flash Image, a.k.a. \"Nano Banana 2,\" is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines advanced contextual understanding with fast, cost-efficient inference, making complex image generation and iterative edits significantly more accessible. Aspect ratios can be controlled with the image_config API Parameter":
+                          - /url: /google/gemini-3.1-flash-image
+                          - generic:
+                            - paragraph: Gemini 3.1 Flash Image, a.k.a. "Nano Banana 2," is Google’s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines advanced contextual understanding with fast, cost-efficient inference, making complex image generation and iterative edits significantly more accessible. Aspect ratios can be controlled with the image_config API Parameter
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "google" [ref=e1511]:
+                              - /url: /google
+                          - generic: Jun 18, 2026
+                          - generic: 131K context
+                          - generic [ref=e1512]:
+                            - generic [ref=e1514]: $0.50/M input tokens
+                            - generic [ref=e1516]: $3/M output tokens
+            - listitem [ref=e1517]:
+              - generic [ref=e1518] [cursor=pointer]:
+                - 'link "Google: Nano Banana Pro (Gemini 3 Pro Image)" [ref=e1519]':
+                  - /url: /google/gemini-3-pro-image
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - link [ref=e1520]:
+                            - /url: /google
+                            - img "Favicon for google" [ref=e1524]
+                          - 'link "Google: Nano Banana Pro (Gemini 3 Pro Image)"':
+                            - /url: /google/gemini-3-pro-image
+                          - button "Copy to clipboard" [ref=e1525]
+                        - generic:
+                          - generic: 1.37B tokens
+                          - button "Tokens processed in the last 7 days" [ref=e1529]
+                      - generic:
+                        - link:
+                          - /url: /google/gemini-3-pro-image
+                          - generic:
+                            - paragraph: Nano Banana Pro is Google’s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and high-fidelity visual synthesis. The model generates context-rich graphics, from infographics and diagrams to cinematic composites, and can incorporate real-time information via Search grounding. It offers industry-leading text rendering in images (including long passages and multilingual layouts), consistent multi-image blending, and accurate identity preservation across up to five subjects. Nano Banana Pro adds fine-grained creative controls such as localized edits, lighting and focus adjustments, camera transformations, and support for 2K/4K outputs and flexible aspect ratios. It is designed for professional-grade design, product visualization, storyboarding, and complex multi-element compositions while remaining efficient for general image creation workflows.
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: by
+                            - link "google" [ref=e1532]:
+                              - /url: /google
+                          - generic: Jun 18, 2026
+                          - generic: 131K context
+                          - generic [ref=e1533]:
+                            - generic [ref=e1535]: $2/M input tokens
+                            - generic [ref=e1537]: $12/M output tokens
+      - generic [ref=e643]:
+        - generic [ref=e644]:
+          - link [ref=e645] [cursor=pointer]:
+            - /url: /
+            - img "OpenRouter" [ref=e646]
+          - generic [ref=e647]: © 2026 OpenRouter, Inc
+        - generic [ref=e648]:
+          - heading "Product" [level=3] [ref=e649]
+          - list [ref=e650]:
+            - listitem [ref=e651]:
+              - link "Chat" [ref=e652] [cursor=pointer]:
+                - /url: /chat
+            - listitem [ref=e653]:
+              - link "Rankings" [ref=e654] [cursor=pointer]:
+                - /url: /rankings
+            - listitem [ref=e655]:
+              - link "Apps" [ref=e656] [cursor=pointer]:
+                - /url: /apps
+            - listitem [ref=e657]:
+              - link "Models" [ref=e658] [cursor=pointer]:
+                - /url: /models
+            - listitem [ref=e659]:
+              - link "Providers" [ref=e660] [cursor=pointer]:
+                - /url: /providers
+            - listitem [ref=e661]:
+              - link "Pricing" [ref=e662] [cursor=pointer]:
+                - /url: /pricing
+            - listitem [ref=e663]:
+              - link "Enterprise" [ref=e664] [cursor=pointer]:
+                - /url: /enterprise
+            - listitem [ref=e665]:
+              - link "Labs" [ref=e666] [cursor=pointer]:
+                - /url: /labs
+        - generic [ref=e667]:
+          - heading "Company" [level=3] [ref=e668]
+          - list [ref=e669]:
+            - listitem [ref=e670]:
+              - link "About" [ref=e671] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e672]:
+              - link "Blog" [ref=e673] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e674]:
+              - link "Careers Hiring" [ref=e675] [cursor=pointer]:
+                - /url: /careers
+                - text: Careers
+                - generic [ref=e676]: Hiring
+            - listitem [ref=e677]:
+              - link "Privacy" [ref=e678] [cursor=pointer]:
+                - /url: /privacy
+            - listitem [ref=e679]:
+              - link "Terms of Service" [ref=e680] [cursor=pointer]:
+                - /url: /terms
+            - listitem [ref=e681]:
+              - link "Support" [ref=e682] [cursor=pointer]:
+                - /url: /support
+            - listitem [ref=e683]:
+              - link "Works With OR" [ref=e684] [cursor=pointer]:
+                - /url: /works-with-openrouter
+            - listitem [ref=e685]:
+              - link "Data" [ref=e686] [cursor=pointer]:
+                - /url: /data
+        - generic [ref=e687]:
+          - heading "Developer" [level=3] [ref=e688]
+          - list [ref=e689]:
+            - listitem [ref=e690]:
+              - link "Documentation" [ref=e691] [cursor=pointer]:
+                - /url: /docs
+            - listitem [ref=e692]:
+              - link "API Reference" [ref=e693] [cursor=pointer]:
+                - /url: /docs/api_reference/overview
+            - listitem [ref=e694]:
+              - link "SDK" [ref=e695] [cursor=pointer]:
+                - /url: /sdk
+            - listitem [ref=e696]:
+              - link "Status" [ref=e697] [cursor=pointer]:
+                - /url: https://status.openrouter.ai
+        - generic [ref=e698]:
+          - heading "Connect" [level=3] [ref=e699]
+          - list [ref=e700]:
+            - listitem [ref=e701]:
+              - link "Discord" [ref=e702] [cursor=pointer]:
+                - /url: https://discord.gg/fVyRaUDgxW
+            - listitem [ref=e703]:
+              - link "GitHub" [ref=e704] [cursor=pointer]:
+                - /url: https://github.com/OpenRouterTeam
+            - listitem [ref=e705]:
+              - link "LinkedIn" [ref=e706] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/104068329
+            - listitem [ref=e707]:
+              - link "X" [ref=e708] [cursor=pointer]:
+                - /url: https://twitter.com/openrouter
+            - listitem [ref=e709]:
+              - link "YouTube" [ref=e710] [cursor=pointer]:
+                - /url: https://www.youtube.com/@OpenRouterAI
+  - alert [ref=e711]
+  - generic:
+    - region "Notifications"
